@@ -36,9 +36,7 @@ Realtime cricket scoreboard generator built with HTML5, CSS and JS.
 
 - Repeat the same process for subsequent matches.
 
-## How to Run
 
-Just run the `index.html` in your browser.
 
 
 
